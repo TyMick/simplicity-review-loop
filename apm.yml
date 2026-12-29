@@ -1,4 +1,5 @@
 name: simplicity-review-loop
 version: 1.0.0
+license: Apache-2.0
 description: Iterative code review for simplicity, repository conventions, and duplicate sources of truth.
 targets: [copilot, codex]
